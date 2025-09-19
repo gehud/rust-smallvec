@@ -11,6 +11,9 @@ categories = ["data-structures"]
 readme = "README.md"
 documentation = "https://docs.rs/smallvec/"
 
+[lib]
+crate-type = ["lib", "dylib"]
+
 [features]
 const_generics = []
 const_new = ["const_generics"]
